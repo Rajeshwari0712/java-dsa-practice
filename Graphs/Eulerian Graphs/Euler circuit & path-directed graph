@@ -1,0 +1,8 @@
+In the case of directed graphs we have indegree and outdegree
+so in order to have a euler path in a directed graph 
+-> outdegree[source]-indegree[source]=1
+-> indegree[dest]-outdegree[dest]=1
+-> for all other node indegree[node]==outdegree[node]
+
+Eulerian circuit :
+-> indegree[node]==outdegree[node] for all nodes
