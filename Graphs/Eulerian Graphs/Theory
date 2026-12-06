@@ -1,0 +1,30 @@
+*Euler Path- A path of all edges where each edge is visited exactly once.
+*not all graphs have eulerian path.
+*Be careful from which node you start your eulerian path.
+
+
+*Eulerian circuit - an eulerian path which starts and ends on same node.Also know as eulerian cycle.
+*Not all graphs have eulerian circuit
+*if a graph has eulerian circuit we can start from any node to form a eulerian circuit/cycle.
+
+*If the graph does not have Eulerian Circuit
+  -> Either you won't be able to come back to the start node.
+  -> Or, you will not be able to visit all edges of graph.
+
+*All non-zero degree vertices must belong to a single connected component.=> for both euler path and cycle
+
+*All vertices have even degrees in eulerian cycle.
+  -> bcz we need to come out from the visited node to form a cycle / visit other nodes.
+
+*A graph that has euler path but not circuit is also called as semi-eulerian graph.
+
+*A graph that has euler circuit is called eulerian graph.
+
+Semi Eulerian Graph :-
+->The degree of start vertex and end vertex are always odd.
+
+ 
+
+
+
+
