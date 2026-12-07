@@ -9,6 +9,12 @@ in res array and add the new node and its cummulative dist in pq.
 6. perform this until all nodes are popped from pq.
 */
 
+/*
+Time Complexity: \(O((V+E)\log E)\), commonly simplified to \(O((V+E)\log V)\) for a simple graph.
+
+Space Complexity: \(O(V+E)\) including the adjacency list; auxiliary space is \(O(V+E)\) in the worst case.
+*/
+
 class Solution {
     public ArrayList<Integer> dijkstra(ArrayList<ArrayList<ArrayList<Integer>>> adj,
                                        int src) {
