@@ -1,0 +1,7 @@
+* can't work with negative edges.
+* obviously won't detect negative cycle.
+
+0-1
+*suppose the distance between 0 & 1 be -1 
+*so let the src be 0 then 0-0 dist = 0, 0-1 dist = -1, but when we visit the 1 and check it's neighbours that is 0 we might update distance as -2 ans -2 is less than 0 z
+* it is not possible to detect this negative cycles.
