@@ -1,0 +1,18 @@
+/*
+Prim's algorithm grows a tree one vertex at a time by choosing the cheapest edge connecting the existing tree to a new vertex.
+*/
+
+/*
+Prim's Algorithm – Execution Summary
+1. Start with any vertex and mark it as visited.
+2. Insert all edges connecting the visited vertex to its unvisited neighbours into a Min PriorityQueue (based on edge weight).
+3. Extract the edge with the minimum weight.
+4. If the destination vertex is already visited, skip that edge.
+5. Otherwise:
+   - Add its weight to the MST total cost.
+   - Mark the destination vertex as visited.
+   - Insert all its edges connecting to unvisited neighbours into the PriorityQueue.
+6. Repeat until all vertices are visited or the PriorityQueue becomes empty.
+7. Return the total MST weight.
+Key point: Prim's algorithm always selects the minimum-weight edge connecting the current MST to an unvisited vertex, ensuring that no cycle is formed.
+*/
