@@ -16,3 +16,14 @@ Prim's Algorithm – Execution Summary
 7. Return the total MST weight.
 Key point: Prim's algorithm always selects the minimum-weight edge connecting the current MST to an unvisited vertex, ensuring that no cycle is formed.
 */
+
+Imagine you're building a network connecting 5 cities.
+You want:
+- Every city to be connected.
+- Minimum total construction cost.
+- No unnecessary cycles.
+This is exactly what a Minimum Spanning Tree does.
+The greedy idea behind Prim's
+Don't think about finding the shortest path between two vertices. Think about expanding one connected group of vertices.
+
+Suppose we start at vertex 0.
