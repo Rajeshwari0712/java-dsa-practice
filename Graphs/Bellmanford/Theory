@@ -1,0 +1,5 @@
+* It only works on directed graphs.
+* If a graph is undirected make it directed by adding directed aedge between two node in both the directions.
+* We have to relax the edges V-1 times where V is the no.of edges.
+* the relaxation technique can be seen in the code.
+* Inorder to detect the negative cycles we can perform relaxation Vth time and if the nodes are relaxed during that time then we can definitely say that there is a negative cycle.
