@@ -1,3 +1,9 @@
+/* 
+The intuition for this problem is that we are trying to put one box in another box.
+We try this for as many boxes as possible.
+If no boxes fit we start a new box.
+*/
+
 class Solution {
     public int findMinArrowShots(int[][] points) {
         int n = points.length;
